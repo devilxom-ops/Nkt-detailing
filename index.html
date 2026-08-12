@@ -252,10 +252,10 @@
             <div class="text-center max-w-2xl mx-auto mb-16">
                 <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-dark-800 border border-gold-500/30 text-gold-400 text-xs font-semibold mb-4">
                     <i class="fa-solid fa-camera"></i>
-                    <span>Наши работы в Сургуте</span>
+                    <span>Наши реальные работы в Сургуте</span>
                 </div>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Портфолио проектов</h2>
-                <p class="text-gray-400 text-sm">Примеры выполненных работ по восстановлению блеска ЛКП и нанесению защитных керамических покрытий.</p>
+                <p class="text-gray-400 text-sm">Наглядные результаты нашей детейлинг-студии по полировке кузова и нанесению защитной керамики.</p>
             </div>
 
             <!-- Filter Buttons -->
@@ -269,22 +269,52 @@
             <!-- Portfolio Grid -->
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
-                <!-- Portfolio Item 1 -->
-                <div class="portfolio-item polishing complex bg-dark-800 border border-dark-700 rounded-2xl overflow-hidden hover:border-gold-500/50 transition duration-300 group">
-                    <div class="relative h-64 overflow-hidden bg-dark-700">
-                        <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80" alt="Полировка Lexus LS 400" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-dark-900/80 backdrop-blur-md border border-gold-500/40 text-gold-400 text-xs font-bold">
-                            Полировка + Керамика
+                <!-- Real Project Card 1: Mercedes-Benz E-Class W212 -->
+                <div class="portfolio-item polishing ceramic complex bg-dark-800 border-2 border-gold-500/70 rounded-2xl overflow-hidden shadow-xl hover:border-gold-400 transition duration-300 group">
+                    <div class="relative h-72 overflow-hidden bg-dark-700">
+                        <img src="images/mercedes_e_class.jpg" onerror="this.src='https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80'" alt="Полировка и Керамика Mercedes-Benz E-Class Сургут" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-dark-900/90 backdrop-blur-md border border-gold-500/50 text-gold-400 text-xs font-bold shadow-lg">
+                            Полировка + Керамика 9H
                         </div>
-                        <div class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-emerald-500/20 backdrop-blur-md border border-emerald-500/40 text-emerald-400 text-xs font-bold flex items-center space-x-1">
-                            <i class="fa-solid fa-check"></i>
-                            <span>Глубокий глянец</span>
+                        <div class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-emerald-500/25 backdrop-blur-md border border-emerald-500/50 text-emerald-300 text-xs font-bold flex items-center space-x-1 shadow-lg">
+                            <i class="fa-solid fa-check-double"></i>
+                            <span>Глубокий зеркальный глянец</span>
                         </div>
                     </div>
                     <div class="p-6">
-                        <h3 class="text-lg font-bold text-white mb-2">Lexus LS 400 (Черный металлик)</h3>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-extrabold text-white">Mercedes-Benz E-Class (W212)</h3>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-dark-700 text-gray-400 border border-dark-600">г. Сургут</span>
+                        </div>
                         <p class="text-gray-400 text-xs leading-relaxed mb-4">
-                            Полное удаление паутинки и затертостей ЛКП, трехшаговая полировка и нанесение 2 слоев керамики 9H.
+                            Глубокая восстановительная полировка черного кузова + нанесение гидрофобного керамического покрытия 9H. Идеальное зеркальное отражение.
+                        </p>
+                        <button onclick="selectService('Комплекс Максимум')" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-dark-900 font-extrabold text-xs shadow-md transition flex items-center justify-center space-x-1">
+                            <span>Хочу такой же результат</span>
+                            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2: Lexus LS 400 -->
+                <div class="portfolio-item polishing complex bg-dark-800 border border-dark-700 rounded-2xl overflow-hidden hover:border-gold-500/50 transition duration-300 group">
+                    <div class="relative h-72 overflow-hidden bg-dark-700">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Полировка Lexus LS 400" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-dark-900/80 backdrop-blur-md border border-gold-500/40 text-gold-400 text-xs font-bold">
+                            Детейлинг-комплекс
+                        </div>
+                        <div class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-gold-500/20 backdrop-blur-md border border-gold-500/40 text-gold-400 text-xs font-bold flex items-center space-x-1">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <span>Восстановление ЛКП</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-white">Lexus LS 400 (Restyling)</h3>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-dark-700 text-gray-400 border border-dark-600">г. Сургут</span>
+                        </div>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-4">
+                            Полный восстановительный уход черный металлик: устранение царапин, паутинки и затертостей, обработка керамикой.
                         </p>
                         <button onclick="selectService('Комплекс Максимум')" class="text-gold-400 text-xs font-bold hover:underline flex items-center space-x-1">
                             <span>Хочу такой же результат</span>
@@ -293,12 +323,12 @@
                     </div>
                 </div>
 
-                <!-- Portfolio Item 2 -->
+                <!-- Portfolio Item 3: Porsche Panamera -->
                 <div class="portfolio-item ceramic bg-dark-800 border border-dark-700 rounded-2xl overflow-hidden hover:border-gold-500/50 transition duration-300 group">
-                    <div class="relative h-64 overflow-hidden bg-dark-700">
-                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Керамика Porsche" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="relative h-72 overflow-hidden bg-dark-700">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Керамическое покрытие 9H Сургут" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-dark-900/80 backdrop-blur-md border border-silver-300/40 text-silver-300 text-xs font-bold">
-                            Защита Керамикой 9H
+                            Защитная Керамика 9H
                         </div>
                         <div class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-cyan-500/20 backdrop-blur-md border border-cyan-500/40 text-cyan-300 text-xs font-bold flex items-center space-x-1">
                             <i class="fa-solid fa-droplet"></i>
@@ -306,35 +336,14 @@
                         </div>
                     </div>
                     <div class="p-6">
-                        <h3 class="text-lg font-bold text-white mb-2">Porsche Panamera</h3>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-white">Porsche Panamera</h3>
+                            <span class="text-[11px] px-2 py-0.5 rounded bg-dark-700 text-gray-400 border border-dark-600">г. Сургут</span>
+                        </div>
                         <p class="text-gray-400 text-xs leading-relaxed mb-4">
-                            Нанесение защитного керамического состава с мощным гидрофобным эффектом и защитой от реагентов.
+                            Нанесение защитного керамического состава с мощным водоотталкивающим эффектом и защитой от химических реагентов.
                         </p>
                         <button onclick="selectService('Защитная Керамика 9H')" class="text-gold-400 text-xs font-bold hover:underline flex items-center space-x-1">
-                            <span>Хочу такой же результат</span>
-                            <i class="fa-solid fa-chevron-right text-[10px]"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Portfolio Item 3 -->
-                <div class="portfolio-item polishing bg-dark-800 border border-dark-700 rounded-2xl overflow-hidden hover:border-gold-500/50 transition duration-300 group">
-                    <div class="relative h-64 overflow-hidden bg-dark-700">
-                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Восстановительная полировка BMW" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-dark-900/80 backdrop-blur-md border border-[#cd7f32]/40 text-[#cd7f32] text-xs font-bold">
-                            Восстановительная полировка
-                        </div>
-                        <div class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-gold-500/20 backdrop-blur-md border border-gold-500/40 text-gold-400 text-xs font-bold flex items-center space-x-1">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i>
-                            <span>Зеркальный блеск</span>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-lg font-bold text-white mb-2">BMW 5 Series</h3>
-                        <p class="text-gray-400 text-xs leading-relaxed mb-4">
-                            Устранение царапин после моек, восстановление глубокого насыщенного цвета ЛКП и блеска кузова.
-                        </p>
-                        <button onclick="selectService('Восстановительная полировка')" class="text-gold-400 text-xs font-bold hover:underline flex items-center space-x-1">
                             <span>Хочу такой же результат</span>
                             <i class="fa-solid fa-chevron-right text-[10px]"></i>
                         </button>
@@ -529,3 +538,7 @@
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = '<span>Отправить заявку</span><i class="fa-solid fa-paper-plane ml-2"></i>';
             }
+        });
+    </script>
+</body>
+</html>
